@@ -1,0 +1,24 @@
+{
+  "name": "বাগপুর মাছুম আলী প্রামাণিক উচ্চ বিদ্যালয়",
+  "short_name": "BMAHS",
+  "description": "Institutional Management and Information Portal for BMAHS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#004071",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
